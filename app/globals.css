@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-accent: #1a1af0; 
+  --color-secondary: #f5f2f2;
+  --font-roboto-slab: var(--font-roboto-slab);
+  --font-ubuntu: var(--font-ubuntu)
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background:  #ffffff;
+    --foreground: #ededed;
+  }
+}
+
+@layer utilities {
+  .bg-hero-gradient {
+    background:
+      radial-gradient(at top , #e7f3ff 0%, transparent 60%),
+      radial-gradient(at top left, #6f91f8 0%, transparent 40%),
+      radial-gradient(at bottom right, #6b8df2 0%, transparent 30%),
+      #ffffff;
+  }
+  .bg-hero-gradient-second {
+    background:
+      radial-gradient(at top , #e7f3ff 0%, transparent 60%),
+      radial-gradient(at top left, #6f91f8 0%, transparent 10%),
+      radial-gradient(at bottom right, #6f91f8 0%, transparent 10%),
+      #ffffff;
+  }
+}
+
+body {
+  background: var(--background);
+  
+}
